@@ -347,6 +347,8 @@ h2 { font-size: 25px; line-height: 1.2; font-weight: 700; letter-spacing: -.02em
 .download-card.main { border-color: var(--fill); background: var(--raised); color: var(--muted); }
 .download-card.main b { color: var(--fill); }
 .download-card.main:hover { border-color: var(--focus); background: var(--surface); }
+.commercial-link { margin-top: 16px; color: var(--muted); font-size: 13px; }
+.commercial-link a { margin-left: 5px; }
 .site-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; border-top: 1px solid var(--line); }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--ink); }
